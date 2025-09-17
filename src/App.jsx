@@ -4,10 +4,11 @@ import './App.css'
 // Page components
 import Welcome from './pages/Welcome.jsx'
 import Quiz from './pages/studentsOfTenth/Quiz.jsx'
-import NearByColleges from './pages/studentsOfTenth/NearByColleges.jsx'
+import SuggestedStreams from './pages/studentsOfTenth/SuggestedStreams.jsx'
+import TwelfthPaths from './pages/TwelfthPaths.jsx'
 
 function App() {
-  const [step, setStep] = useState('welcome') // 'welcome' | 'quiz' | 'nearby'
+  const [step, setStep] = useState('welcome') // 'welcome' | 'quiz' | 'nearby' | 'twelfth'
   const [selectedGrade, setSelectedGrade] = useState(null) // '10th' | '12th' | null
   const [marks, setMarks] = useState(null)
 
@@ -31,6 +32,7 @@ function App() {
           selectedGrade={selectedGrade}
           onSelectGrade={handleSelectGrade}
           onStartQuiz={handleStartQuiz}
+          onViewTwelfth={() => setStep('twelfth')}
         />
       )}
 
@@ -39,7 +41,11 @@ function App() {
       )}
 
       {step === 'nearby' && (
-        <NearByColleges />
+        <SuggestedStreams />
+      )}
+
+      {step === 'twelfth' && (
+        <TwelfthPaths />
       )}
     </div>
   )

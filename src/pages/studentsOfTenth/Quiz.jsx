@@ -21,19 +21,22 @@ export default function Quiz({ marks, onComplete }) {
       try {
         localStorage.setItem('tenthQuizResult', JSON.stringify(payload))
       } catch {}
-      // trigger download of JSON for AI model input
-      try {
-        const blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' })
-        const url = URL.createObjectURL(blob)
-        const a = document.createElement('a')
-        a.href = url
-        a.download = 'tenth_quiz_result.json'
-        document.body.appendChild(a)
-        a.click()
-        a.remove()
-        URL.revokeObjectURL(url)
-      } catch {}
 
+      // Send to backend for prediction (if running)
+      try {
+        fetch('http://127.0.0.1:8000/predict', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(payload)
+        })
+          .then((r) => r.json())
+          .then((data) => {
+            try { localStorage.setItem('tenthPrediction', JSON.stringify(data)) } catch {}
+          })
+          .catch(() => {})
+      } catch {}
+      
+      // Only navigate; downloads happen from explicit buttons elsewhere
       onComplete && onComplete(payload)
     }
   }

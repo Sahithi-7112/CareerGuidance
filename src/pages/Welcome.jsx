@@ -1,7 +1,7 @@
 import { useMemo, useState } from 'react'
 
-export default function Welcome({ selectedGrade, onSelectGrade, onStartQuiz }) {
-  const [marks, setMarks] = useState({ maths: '', physics: '', biology: '', social: '' })
+export default function Welcome({ selectedGrade, onSelectGrade, onStartQuiz, onViewTwelfth }) {
+  const [marks, setMarks] = useState({ maths: '', physics: '', chemistry: '', biology: '', social: '' })
 
   const updateMark = (key, value) => {
     setMarks(prev => ({ ...prev, [key]: value }))
@@ -12,6 +12,7 @@ export default function Welcome({ selectedGrade, onSelectGrade, onStartQuiz }) {
     const fields = [
       ['maths', 'Maths'],
       ['physics', 'Physics'],
+      ['chemistry', 'Chemistry'],
       ['biology', 'Biology'],
       ['social', 'Social']
     ]
@@ -35,10 +36,10 @@ export default function Welcome({ selectedGrade, onSelectGrade, onStartQuiz }) {
 
   const startQuizIfValid = () => {
     if (!isValid) return
-    // Normalize numeric values
     const normalized = {
       maths: Number(marks.maths),
       physics: Number(marks.physics),
+      chemistry: Number(marks.chemistry),
       biology: Number(marks.biology),
       social: Number(marks.social)
     }
@@ -71,7 +72,7 @@ export default function Welcome({ selectedGrade, onSelectGrade, onStartQuiz }) {
       {selectedGrade === '10th' && (
         <div style={{ marginTop: 24 }}>
           <h3>Enter your 10th class marks (0 - 100)</h3>
-          <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 12, maxWidth: 500 }}>
+          <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 12, maxWidth: 600 }}>
             <div>
               <label>Maths</label>
               <input
@@ -95,6 +96,18 @@ export default function Welcome({ selectedGrade, onSelectGrade, onStartQuiz }) {
                 style={{ display: 'block', padding: 8, width: '100%' }}
               />
               {errors.physics && <small style={{ color: 'tomato' }}>{errors.physics}</small>}
+            </div>
+            <div>
+              <label>Chemistry</label>
+              <input
+                type="number"
+                min={0}
+                max={100}
+                value={marks.chemistry}
+                onChange={(e) => updateMark('chemistry', e.target.value)}
+                style={{ display: 'block', padding: 8, width: '100%' }}
+              />
+              {errors.chemistry && <small style={{ color: 'tomato' }}>{errors.chemistry}</small>}
             </div>
             <div>
               <label>Biology</label>
@@ -125,6 +138,12 @@ export default function Welcome({ selectedGrade, onSelectGrade, onStartQuiz }) {
           <div style={{ marginTop: 16 }}>
             <button disabled={!isValid} onClick={startQuizIfValid}>Start the Quiz</button>
           </div>
+        </div>
+      )}
+
+      {selectedGrade === '12th' && (
+        <div style={{ marginTop: 24 }}>
+          <button onClick={onViewTwelfth}>View Courses & Careers (Charts)</button>
         </div>
       )}
     </div>
