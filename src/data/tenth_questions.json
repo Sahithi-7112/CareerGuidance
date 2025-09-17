@@ -1,0 +1,214 @@
+{
+  "questions": [
+    {
+      "id": "conf_math",
+      "dataset_column": "Conf_Math",
+      "section": "Academic Confidence",
+      "question": "How confident are you in solving Maths problems without help?",
+      "type": "scale",
+      "scale_min": 1,
+      "scale_max": 5,
+      "encoding": "1-5 scale"
+    },
+    {
+      "id": "conf_sci",
+      "dataset_column": "Conf_Sci",
+      "section": "Academic Confidence",
+      "question": "How much do you enjoy learning Science concepts and doing experiments?",
+      "type": "scale",
+      "scale_min": 1,
+      "scale_max": 5,
+      "encoding": "1-5 scale"
+    },
+    {
+      "id": "conf_bio",
+      "dataset_column": "Conf_Bio",
+      "section": "Academic Confidence",
+      "question": "Do you find Biology (plants, animals, human body) interesting?",
+      "type": "scale",
+      "scale_min": 1,
+      "scale_max": 5,
+      "encoding": "1-5 scale"
+    },
+    {
+      "id": "conf_comm",
+      "dataset_column": "Conf_Comm",
+      "section": "Academic Confidence",
+      "question": "How much do you enjoy studying Commerce-related topics like money, trade, or business?",
+      "type": "scale",
+      "scale_min": 1,
+      "scale_max": 5,
+      "encoding": "1-5 scale"
+    },
+    {
+      "id": "conf_arts",
+      "dataset_column": "Conf_Arts",
+      "section": "Academic Confidence",
+      "question": "Do you like reading, writing stories, or creating art?",
+      "type": "scale",
+      "scale_min": 1,
+      "scale_max": 5,
+      "encoding": "1-5 scale"
+    },
+    {
+      "id": "interest_activity",
+      "dataset_column": "Interest",
+      "section": "Interests & Enjoyment",
+      "question": "Which of these activities do you enjoy the most?",
+      "type": "mcq",
+      "options": [
+        "Solving puzzles or Sudoku",
+        "Doing science experiments or watching science shows",
+        "Drawing, painting, writing, or performing arts",
+        "Thinking about business ideas, trading, or money matters",
+        "Fixing gadgets or doing practical work"
+      ],
+      "encoding": "One-hot (1-Puzzles, 2-Science, 3-Arts, 4-Business, 5-Practical)"
+    },
+    {
+      "id": "freetime_choice",
+      "dataset_column": "FreeTime",
+      "section": "Interests & Enjoyment",
+      "question": "If you had free time, what would you choose?",
+      "type": "mcq",
+      "options": [
+        "Play with numbers or coding games",
+        "Read about animals, medicine, or nature",
+        "Watch motivational business/startup stories",
+        "Make creative art or social media content",
+        "Learn a practical skill (cooking, carpentry, repair, design)"
+      ],
+      "encoding": "One-hot (1-Puzzles, 2-Science, 3-Arts, 4-Business, 5-Practical)"
+    },
+    {
+      "id": "fav_subject",
+      "dataset_column": "FavSub",
+      "section": "Interests & Enjoyment",
+      "question": "Which subject do you look forward to the most in school?",
+      "type": "mcq",
+      "options": [
+        "Maths",
+        "Science (Physics/Chemistry)",
+        "Biology",
+        "Social Studies/Commerce",
+        "Arts/Creativity"
+      ],
+      "encoding": "One-hot (1-Maths, 2-Science, 3-Biology, 4-Commerce, 5-Arts)"
+    },
+    {
+      "id": "apt_hands",
+      "dataset_column": "Apt_Hands",
+      "section": "Aptitude & Personality",
+      "question": "Do you prefer practical hands-on tasks over theory?",
+      "type": "scale",
+      "scale_min": 1,
+      "scale_max": 5,
+      "encoding": "1-5 scale"
+    },
+    {
+      "id": "apt_logic",
+      "dataset_column": "Apt_Logic",
+      "section": "Aptitude & Personality",
+      "question": "Do you enjoy analyzing data, numbers, and logic-based problems?",
+      "type": "scale",
+      "scale_min": 1,
+      "scale_max": 5,
+      "encoding": "1-5 scale"
+    },
+    {
+      "id": "apt_team",
+      "dataset_column": "Apt_Team",
+      "section": "Aptitude & Personality",
+      "question": "Do you like working in a team and sharing ideas?",
+      "type": "scale",
+      "scale_min": 1,
+      "scale_max": 5,
+      "encoding": "1-5 scale"
+    },
+    {
+      "id": "apt_creative",
+      "dataset_column": "Apt_Creative",
+      "section": "Aptitude & Personality",
+      "question": "Do you prefer creative, open-ended tasks where there is no single correct answer?",
+      "type": "scale",
+      "scale_min": 1,
+      "scale_max": 5,
+      "encoding": "1-5 scale"
+    },
+    {
+      "id": "apt_struct",
+      "dataset_column": "Apt_Struct",
+      "section": "Aptitude & Personality",
+      "question": "Do you enjoy step-by-step structured problem-solving?",
+      "type": "scale",
+      "scale_min": 1,
+      "scale_max": 5,
+      "encoding": "1-5 scale"
+    },
+    {
+      "id": "apt_speak",
+      "dataset_column": "Apt_Speak",
+      "section": "Aptitude & Personality",
+      "question": "Do you feel comfortable speaking or presenting in front of others?",
+      "type": "scale",
+      "scale_min": 1,
+      "scale_max": 5,
+      "encoding": "1-5 scale"
+    },
+    {
+      "id": "career_asp",
+      "dataset_column": "CareerAsp",
+      "section": "Career Awareness (Optional)",
+      "question": "Have you ever thought about becoming an Engineer, Doctor, Entrepreneur, Artist, or Skilled Worker?",
+      "type": "yesno_maybe",
+      "options": ["Yes", "No", "Maybe"],
+      "encoding": "Engineer=1, Doctor=2, Entrepreneur=3, Artist=4, Skilled=5, Missing=0"
+    },
+    {
+      "id": "stability_pref",
+      "dataset_column": "Stability",
+      "section": "Decision-Making & Values",
+      "question": "Do you value job stability more than experimenting with new opportunities?",
+      "type": "scale",
+      "scale_min": 1,
+      "scale_max": 5,
+      "encoding": "1-5 scale"
+    },
+    {
+      "id": "higher_studies",
+      "dataset_column": "HigherStudies",
+      "section": "Decision-Making & Values",
+      "question": "Would you prefer a career that involves higher studies or shorter skill-based training?",
+      "type": "mcq",
+      "options": ["Higher studies (long path)", "Short skill-based training"],
+      "encoding": "Higher=1, Skills=0"
+    },
+    {
+      "id": "exams_ok",
+      "dataset_column": "Exams",
+      "section": "Decision-Making & Values",
+      "question": "Are you okay with studying very hard for competitive exams (like NEET, JEE, CA)?",
+      "type": "yesno_maybe",
+      "options": ["Yes", "No", "Maybe"],
+      "encoding": "Yes=2, Maybe=1, No=0"
+    },
+    {
+      "id": "earning_pref",
+      "dataset_column": "Earning",
+      "section": "Decision-Making & Values",
+      "question": "Do you want a career where you can earn quickly or grow slowly but steadily?",
+      "type": "mcq",
+      "options": ["Earn quickly", "Grow slowly but steadily"],
+      "encoding": "Quick=0, Long-term=1"
+    },
+    {
+      "id": "identity_pref",
+      "dataset_column": "Identity",
+      "section": "Decision-Making & Values",
+      "question": "Do you see yourself more as a problem-solver, a healer, a creator, a business leader, or a skilled worker?",
+      "type": "mcq",
+      "options": ["Problem-solver", "Healer", "Creator", "Business leader", "Skilled worker"],
+      "encoding": "Problem=1, Healer=2, Creator=3, Business=4, Skilled=5"
+    }
+  ]
+}
