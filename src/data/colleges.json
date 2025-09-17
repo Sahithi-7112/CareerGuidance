@@ -1,0 +1,98 @@
+[
+  {
+    "name": "GOVT (VO, NAMPALI K Prasad",
+    "area": "Hyderabad Nampally",
+    "pincode": "500001",
+    "streams": ["Vocational"]
+  },
+  {
+    "name": "Government Junior College, Hyderabad",
+    "area": "Hyderabad",
+    "pincode": "500001",
+    "streams": ["General"]
+  },
+  {
+    "name": "Government Junior College, Secunderabad",
+    "area": "Secunderabad",
+    "pincode": "500003",
+    "streams": ["General"]
+  },
+  {
+    "name": "Government Junior College, Charminar",
+    "area": "Charminar",
+    "pincode": "500002",
+    "streams": ["General"]
+  },
+  {
+    "name": "Government Junior College, Kukatpally",
+    "area": "Kukatpally",
+    "pincode": "500072",
+    "streams": ["General", "Vocational"]
+  },
+  {
+    "name": "Government Junior College, Miyapur",
+    "area": "Miyapur",
+    "pincode": "500049",
+    "streams": ["General"]
+  },
+  {
+    "name": "Government Junior College, Gachibowli",
+    "area": "Gachibowli",
+    "pincode": "500032",
+    "streams": ["General"]
+  },
+  {
+    "name": "Government Junior College, Kondapur",
+    "area": "Kondapur",
+    "pincode": "500084",
+    "streams": ["General"]
+  },
+  {
+    "name": "Government Junior College, Madhapur",
+    "area": "Madhapur",
+    "pincode": "500081",
+    "streams": ["General", "Vocational"]
+  },
+  {
+    "name": "Government Junior College, Banjara Hills",
+    "area": "Banjara Hills",
+    "pincode": "500034",
+    "streams": ["General"]
+  },
+  {
+    "name": "Government Junior College, Jubilee Hills",
+    "area": "Jubilee Hills",
+    "pincode": "500033",
+    "streams": ["General"]
+  },
+  {
+    "name": "Government Junior College, Malakpet",
+    "area": "Malakpet",
+    "pincode": "500036",
+    "streams": ["General"]
+  },
+  {
+    "name": "Government Junior College, Dilsukhnagar",
+    "area": "Dilsukhnagar",
+    "pincode": "500060",
+    "streams": ["General"]
+  },
+  {
+    "name": "Government Junior College, L.B. Nagar",
+    "area": "L.B. Nagar",
+    "pincode": "500074",
+    "streams": ["General"]
+  },
+  {
+    "name": "Government Junior College, Uppal",
+    "area": "Uppal",
+    "pincode": "500039",
+    "streams": ["General"]
+  },
+  {
+    "name": "Government Junior College, Malkajgiri",
+    "area": "Malkajgiri",
+    "pincode": "500047",
+    "streams": ["General"]
+  }
+]
